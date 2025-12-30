@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- remix icon cdn link  -->
+     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+
+     <!-- font awesome cdn link  -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+ 
+     <!-- custom css file link  -->
+     <link rel="stylesheet" href="css/style.css">
+</head>
+<style>
+    /* ---- product section ---- */
+
+.products .box-container {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: (minmax(26rem, 1fr))[auto-fit];
+    grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 3rem;
+    background-color: #f0e8e4;
+}
+
+.products .box-container .box {
+    position: relative;
+    background: #f5eeeb;
+    overflow: hidden;
+    border-radius: 2rem;
+    border: 0.1rem solid #caab9f;
+}
+
+.products .box-container .box:hover .image img {
+    -webkit-transform: scale(1.2);
+    transform: scale(1.2);
+}
+
+.products .box-container .box:hover .icons {
+    top: 0;
+}
+
+.products .box-container .box .icons {
+    position: absolute;
+    top: -100%;
+    left: 0;
+    height: 30rem;
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    gap: .5rem;
+    background: rgba(242, 242, 242, 0.7);
+    z-index: 10;
+}
+
+.products .box-container .box .icons a {
+    text-align: center;
+    height: 5rem;
+    line-height: 5rem;
+    width: 5rem;
+    background: #e1cec7;
+    color: #5e473e;
+    border-radius: 50%;
+    font-size: 2rem;
+    -webkit-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.products .box-container .box .icons a:hover {
+    background: #5e473e;
+    color: #e1cec7;
+}
+
+.products .box-container .box .image {
+    height: 30rem;
+    width: 100%;
+    overflow: hidden;
+}
+
+.products .box-container .box .image img {
+    height: 100%;
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.products .box-container .box .content {
+    padding: 1.5rem 2rem;
+}
+
+.products .box-container .box .content .price {
+    font-size: 1.7rem;
+    color: #b58d7e;
+}
+
+.products .box-container .box .content h3 {
+    font-size: 2rem;
+    color: #5e473e;
+    padding: .5rem 0;
+}
+
+.products .box-container .box .content .stars {
+    font-size: 1.7rem;
+}
+
+.products .box-container .box .content .stars i {
+    color: gold;
+}
+
+.products .box-container .box .content .stars span {
+    color: #b58d7e;
+}
+</style>
+<body>
+    <!-- products section start -->
+
+    <section class="products">
+
+        <h1 class="title"> <span>our products</span> <a href="#">view all >></a> </h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="ri-shopping-cart-line"></a>
+                    <a href="#" class="ri-heart-line"></a>
+                    <a href="#" class="ri-eye-line"></a>
+                </div>
+                <div class="image">
+                    <img src="image/product-1.png" alt="">
+                </div>
+                <div class="content">
+                    <div class="price">RS.1400</div>
+                    <h3>modern furniture</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span> (50) </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="ri-shopping-cart-line"></a>
+                    <a href="#" class="ri-heart-line"></a>
+                    <a href="#" class="ri-eye-line"></a>
+                </div>
+                <div class="image">
+                    <img src="image/product-2.png" alt="">
+                </div>
+                <div class="content">
+                    <div class="price">RS.1250</div>
+                    <h3>modern furniture</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span> (50) </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="ri-shopping-cart-line"></a>
+                    <a href="#" class="ri-heart-line"></a>
+                    <a href="#" class="ri-eye-line"></a>
+                </div>
+                <div class="image">
+                    <img src="image/product-3.png" alt="">
+                </div>
+                <div class="content">
+                    <div class="price">RS.1400</div>
+                    <h3>modern furniture</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span> (50) </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="ri-shopping-cart-line"></a>
+                    <a href="#" class="ri-heart-line"></a>
+                    <a href="#" class="ri-eye-line"></a>
+                </div>
+                <div class="image">
+                    <img src="image/product-4.png" alt="">
+                </div>
+                <div class="content">
+                    <div class="price">RS.1500</div>
+                    <h3>modern furniture</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span> (50) </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="ri-shopping-cart-line"></a>
+                    <a href="#" class="ri-heart-line"></a>
+                    <a href="#" class="ri-eye-line"></a>
+                </div>
+                <div class="image">
+                    <img src="image/product-5.png" alt="">
+                </div>
+                <div class="content">
+                    <div class="price">RS.1800</div>
+                    <h3>modern furniture</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span> (50) </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="ri-shopping-cart-line"></a>
+                    <a href="#" class="ri-heart-line"></a>
+                    <a href="#" class="ri-eye-line"></a>
+                </div>
+                <div class="image">
+                    <img src="image/product-6.png" alt="">
+                </div>
+                <div class="content">
+                    <div class="price">RS.2000</div>
+                    <h3>modern furniture</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span> (50) </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="ri-shopping-cart-line"></a>
+                    <a href="#" class="ri-heart-line"></a>
+                    <a href="#" class="ri-eye-line"></a>
+                </div>
+                <div class="image">
+                    <img src="image/product-7.png" alt="">
+                </div>
+                <div class="content">
+                    <div class="price">RS.1350</div>
+                    <h3>modern furniture</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span> (50) </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="icons">
+                    <a href="#" class="ri-shopping-cart-line"></a>
+                    <a href="#" class="ri-heart-line"></a>
+                    <a href="#" class="ri-eye-line"></a>
+                </div>
+                <div class="image">
+                    <img src="image/product-8.png" alt="">
+                </div>
+                <div class="content">
+                    <div class="price">RS.1950</div>
+                    <h3>modern furniture</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span> (50) </span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- products section end -->
+</body>
+</html>

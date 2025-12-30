@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- remix icon cdn link  -->
+     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+
+     <!-- font awesome cdn link  -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+ 
+     <!-- custom css file link  -->
+     <link rel="stylesheet" href="css/style.css">
+</head>
+<style>
+    .category .box-container {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: (minmax(16rem, 1fr))[auto-fit];
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.5rem;
+}
+
+.category .box-container .box {
+    padding: 2rem;
+    text-align: center;
+    border-radius: 2rem;
+    background: #f0e8e4;
+}
+
+.category .box-container .box:hover {
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.category .box-container .box:hover img {
+    transform: translateY(-3px);
+}
+
+.category .box-container .box img {
+    height: 6rem;
+    margin-bottom: 1rem;
+}
+
+.category .box-container .box h3 {
+    font-size: 1.7rem;
+    color: #5e473e;
+}
+
+</style>
+<body>
+    <!-- category section start -->
+
+    <section class="category">
+
+        <h1 class="title"> <span>our categories</span> <a href="#">view all >></a> </h1>
+
+        <div class="box-container">
+
+            <a href="#" class="box">
+                <img src="image/icon-1.png" alt="">
+                <h3>house sofa</h3>
+            </a>
+
+            <a href="#" class="box">
+                <img src="image/icon-2.png" alt="">
+                <h3>working table</h3>
+            </a>
+
+            <a href="#" class="box">
+                <img src="image/icon-3.png" alt="">
+                <h3>corner table</h3>
+            </a>
+
+            <a href="#" class="box">
+                <img src="image/icon-4.png" alt="">
+                <h3>office chair</h3>
+            </a>
+
+            <a href="#" class="box">
+                <img src="image/icon-5.png" alt="">
+                <h3>new wardrobe</h3>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- category section end -->
+    
+</body>
+</html>

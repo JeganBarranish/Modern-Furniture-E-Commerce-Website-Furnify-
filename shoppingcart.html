@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- remix icon cdn link  -->
+     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+
+     <!-- font awesome cdn link  --> 
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+ 
+     <!-- custom css file link  -->
+     <link rel="stylesheet" href="css/style.css">
+</head>
+<style>
+    /* shopping cart start */
+
+.shopping-cart {
+    position: fixed;
+    top: 1.5%;
+    bottom: 1.5%;
+    right: -101%;
+    z-index: 1000;
+    width: 35rem;
+    /* height: 100vh; */
+    background: #f0e8e4;
+    padding: 2rem;
+    padding-top: 8rem;
+    overflow-y: scroll;
+    margin: 2%;
+    border-radius: 3rem;
+}
+
+.shopping-cart.active {
+    right: 0;
+    -webkit-box-shadow: 0 0 0 100vw rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 0 100vw rgba(0, 0, 0, 0.5);
+    -webkit-transition: .4s linear;
+    transition: .4s linear;
+}
+
+.shopping-cart::-webkit-scrollbar {
+    width: 0;
+}
+
+.shopping-cart::-webkit-scrollbar-track {
+    background: #eae0dc;
+}
+
+.shopping-cart::-webkit-scrollbar-thumb {
+    background: #b58d7e;
+}
+
+.shopping-cart .box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    gap: 1.5rem;
+    position: relative;
+    margin-bottom: 1rem;
+    padding: .75rem;
+    background-color: #faf7f6;
+    border-radius: 1rem;
+}
+
+.shopping-cart .box .close-icon {
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    font-size: 2rem;
+    color: #5e473e;
+    cursor: pointer;
+}
+
+.shopping-cart .box .close-icon:hover {
+    color: #9e7464;
+}
+
+.shopping-cart .box img {
+    border-radius: .65rem;
+    height: 8rem;
+}
+
+.shopping-cart .box .content h3 {
+    color: #5e473e;
+    font-size: 1.8rem;
+    padding-bottom: .5rem;
+}
+
+.shopping-cart .box .content span {
+    font-size: 1.5rem;
+    color: #b58d7e;
+}
+
+.shopping-cart .box .content span.multiply {
+    margin: 0 1rem;
+}
+
+.shopping-cart .total {
+    text-align: center;
+    font-size: 2rem;
+    padding: 1rem 0;
+    color: #845f51;
+}
+
+.shopping-cart .total span {
+    color: #5e473e;
+}
+
+.shopping-cart .btn {
+    width: 100%;
+    text-align: center;
+}
+
+/* shopping cart end */
+</style>
+<body>
+    <!-- shopping cart start  -->
+
+    <div class="shopping-cart">
+
+        <div class="box">
+            <i class="ri-close-line close-icon"></i>
+            <img src="image/cart-img-1.jpg" alt="">
+            <div class="content">
+                <h3>modern furniture</h3>
+                <span class="quantity"> 1 </span>
+                <span class="multiply"> x </span>
+                <span class="price"> RS.1400 </span>
+            </div>
+        </div>
+
+        <div class="box">
+            <i class="ri-close-line close-icon"></i>
+            <img src="image/cart-img-2.jpg" alt="">
+            <div class="content">
+                <h3>modern furniture</h3>
+                <span class="quantity"> 1 </span>
+                <span class="multiply"> x </span>
+                <span class="price"> RS.1500 </span>
+            </div>
+        </div>
+
+        <div class="box">
+            <i class="ri-close-line close-icon"></i>
+            <img src="image/cart-img-3.jpg" alt="">
+            <div class="content">
+                <h3>modern furniture</h3>
+                <span class="quantity"> 1 </span>
+                <span class="multiply"> x </span>
+                <span class="price"> RS.1500 </span>
+            </div>
+        </div>
+
+        <div class="box">
+            <i class="ri-close-line close-icon"></i>
+            <img src="image/cart-img-4.jpg" alt="">
+            <div class="content">
+                <h3>modern furniture</h3>
+                <span class="quantity"> 1 </span>
+                <span class="multiply"> x </span>
+                <span class="price"> RS.1800 </span>
+            </div>
+        </div>
+
+        <h3 class="total"> total : <span>RS.3000</span> </h3>
+        <a href="#" class="btn">checkout cart</a>
+
+    </div>
+
+    <!-- shopping cart end  -->
+     <script>
+        let closer = document.querySelector('#closer');
+
+closer.onclick = () => {
+    closer.style.display = 'none';
+    navbar.classList.remove('active');
+    cart.classList.remove('active');
+    loginForm.classList.remove('active');
+}
+
+let navbar = document.querySelector('.navbar');
+
+document.querySelector('#menu-btn').onclick = () => {
+    closer.style.display = "block";
+    navbar.classList.toggle('active');  
+}
+
+let cart = document.querySelector('.shopping-cart');
+
+document.querySelector('#cart-btn').onclick = () => {
+    closer.style.display = "block";
+    cart.classList.toggle('active');
+}
+
+
+let loginForm = document.querySelector('.login-form');
+
+document.querySelector('#login-btn').onclick = () => {
+    closer.style.display = "block";
+    loginForm.classList.toggle('active');
+}
+
+let searchForm = document.querySelector('.header .search-form');
+
+document.querySelector('#search-btn').onclick = () => {
+    searchForm.classList.toggle('active');
+}
+
+window.onscroll = () => {
+    searchForm.classList.remove('active');
+}
+
+let slides = document.querySelectorAll('.home .slides-container .slide');
+let index = 0;
+
+function next() {
+    slides[index].classList.remove('active');
+    index = (index + 1) % slides.length;
+    slides[index].classList.add('active');
+}
+
+function prev() {
+    slides[index].classList.remove('active');
+    index = (index - 1 + slides.length) % slides.length;
+    slides[index].classList.add('active');
+}
+
+document.querySelector('.login-form').onsubmit = function (e) {
+    e.preventDefault(); // Prevent form submission for validation
+
+    let email = document.querySelector('#email').value;
+    let password = document.querySelector('#password').value;
+    
+    // Regular expressions
+    let emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    let passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d!@#$%^&*]{8,}$/;
+
+    if (!emailRegex.test(email)) {
+        alert("Invalid email format. Please enter a valid email.");
+        return;
+    }
+
+    if (!passwordRegex.test(password)) {
+        alert("Password must be at least 8 characters long and contain at least one letter and one number.");
+        return;
+    }
+
+    alert("Login successful!");
+    this.submit(); // Proceed with form submission if validation passes
+};
+     </script>
+</body>
+</html>

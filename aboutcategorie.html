@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- remix icon cdn link  -->
+     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+
+     <!-- font awesome cdn link  -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+ 
+     <!-- custom css file link  -->
+     <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ---- services section ---- */
+
+.services .box-container {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: (minmax(30rem, 1fr))[auto-fit];
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.services .box-container .box {
+    padding: 2rem;
+    text-align: center;
+    background-color: #f0e8e4;
+    border-radius: 2rem;
+}
+
+.services .box-container .box:hover {
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.services .box-container .box:hover img {
+    transform: translateY(-3px);
+}
+
+.services .box-container .box img {
+    font-size: 8rem;
+    margin-bottom: 1rem;
+}
+
+.services .box-container .box h3 {
+    font-size: 2.2rem;
+    color: #5e473e;
+}
+
+.services .box-container .box p {
+    font-size: 1.4rem;
+    color: #b58d7e;
+    line-height: 2;
+    padding: 1rem 0;
+}
+    </style>
+</head>
+<body>
+     <!-- services section start -->
+
+     <section class="services">
+
+        <h1 class="title"> <span>our services</span> <a href="#">view all >></a> </h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <img src="image/serv-1.png" alt="">
+                <h3>product selling</h3>
+                <p>Crafted with excellence and designed for comfort, our sofas redefine luxury. Experience unmatched quality and elegance in every detail.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+
+            <div class="box">
+                <img src="image/serv-2.png" alt="">
+                <h3>product designing</h3>
+                <p>Crafted with precision and innovation, our designs blend elegance and functionality to redefine modern living.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+
+            <div class="box">
+                <img src="image/serv-3.png" alt="">
+                <h3>24 / 7 support</h3>
+                <p>We’re here for you anytime! Reach out to us 24/7 for assistance, inquiries, or support.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- services section end -->
+</body>
+</html>
